@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Generated reports
+reports/*.html
+
+# Reports
+reports/figures/*.png
+reports/*.html

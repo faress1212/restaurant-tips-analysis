@@ -1,0 +1,16 @@
+# Configuration for the Restaurant Tips Analysis project.
+
+data:
+  source: "seaborn_builtin"   # dataset is loaded via seaborn.load_dataset("tips"), no file needed
+
+visualization:
+  box_or_violin: "box"        # default chart kind for plot_bill_by_day
+
+maps:
+  cairo: [30.033333, 31.233334]
+  alexandria: [31.205753, 29.924526]
+  zoom_start: 6
+
+output:
+  figures_path: "reports/figures"
+  map_output_path: "reports/egypt_cities_map.html"
