@@ -1,4 +1,4 @@
-# Restaurant Tips Analysis 🍽️
+# Restaurant Tips Analysis
 
 Exploring the classic **restaurant tips** dataset to understand how much guests tip, and how that relates to the total bill, day of the week, and party size — using static, statistical, and interactive visualizations.
 
@@ -75,13 +75,13 @@ Or explore the full analysis interactively:
 jupyter notebook notebooks/restaurant_tips_analysis.ipynb
 ```
 
-## 📈 Key Takeaways
+## Key Takeaways
 
 - Tip amount scales roughly with total bill size, showing a fairly strong positive correlation.
 - Total bill amounts vary somewhat by day of the week, with weekends generally trending higher.
 - Combining static, statistical, and interactive visualizations reveals complementary aspects of the same relationship.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python
 - Pandas, NumPy
@@ -89,6 +89,6 @@ jupyter notebook notebooks/restaurant_tips_analysis.ipynb
 - Plotly (interactive charts)
 - Folium (interactive maps)
 
-## 📄 License
+## License
 
 This project is open source and available under the [MIT License](LICENSE).
